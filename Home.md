@@ -31,5 +31,7 @@ Alternatively to a reboot one can issue
 
 > sudo udevadm control --reload-rules && sudo udevadm trigger
 
+## Daemonizing script
 
-
+Since the code has been transferred from Perl to Python, the architecture has been moved to the much simpler and newer systemd implementation as well.
+Please refer to e.g. the article [Setup a python script as a service through systemctl/systemd](https://medium.com/codex/setup-a-python-script-as-a-service-through-systemctl-systemd-f0cc55a42267) for further details how to do this.
